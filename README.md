@@ -17,6 +17,10 @@
 
 Далі напишіть: «Зіграймо в D&D».
 
+## Як зберігається стан
+
+Ця версія не використовує окремий YAML-файл зі станом кампанії. Інвентар, HP, NPC, квести та локація ведуться в тексті й пам'яті поточної розмови; бій окремо супроводжується коротким підсумком стану. У довгих іграх варто час від часу просити Claude дати зведення.
+
 ## Обмеження
 
 - Кидки генеруються пачкою наперед (економія токенів). ДМ бачить майбутні значення, тому це не «сліпі» кидки: чесність тримається на правилі брати їх по черзі.
@@ -24,7 +28,9 @@
 
 ## English
 
-A Claude skill that runs tabletop RPG sessions as a Game Master (5e compatible, unofficial). Features Python dice rolls, strict initiative order and death saves. The skill instructions are written in Ukrainian. Copy the `dnd-dm-simple` folder to `~/.claude/skills/`.
+A Claude skill that runs tabletop RPG sessions as a Game Master (5e compatible, unofficial). Features Python dice rolls, strict initiative order and death saves. The skill instructions are written in Ukrainian.
+
+The **simple** version does not use a separate YAML campaign-state file. Character state, inventory, NPCs, quests and location are maintained in the conversation and summarized by the Game Master when requested. Copy the `dnd-dm-simple` folder to `~/.claude/skills/` for Claude Code, or package that folder as a ZIP for Claude Desktop/web.
 
 ## Ліцензія
 
