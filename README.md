@@ -34,6 +34,10 @@
 
 - Кидки генеруються пачкою наперед (економія токенів). ДМ бачить майбутні значення, тому це не «сліпі» кидки: чесність тримається на правилі брати їх по черзі.
 
+## Відгуки
+
+Грали? Напишіть в [Issues](../../issues), що сподобалось, а де ДМ накосячив. Баги, ідеї та історії про те, як гоблін з'їв вашого барда, вітаються.
+
 ## English
 
 A Claude skill that runs tabletop RPG sessions as a Game Master (5e compatible, unofficial). Features Python dice rolls, strict initiative order and death saves. The skill instructions are written in Ukrainian.
